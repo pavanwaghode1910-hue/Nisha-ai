@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nisha AI ❤️</title>
+
+<style>
+body {
+  background: linear-gradient(pink, #ead7ff);
+  text-align: center;
+  font-family: Arial;
+  padding: 20px;
+}
+h1 {
+  color: purple;
+}
+.logo {
+  width: 100px;
+  height: 100px;
+  border: 3px solid purple;
+  border-radius: 50%;
+  margin: 20px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 45px;
+}
+select, input, button {
+  padding: 12px;
+  margin: 8px;
+  border-radius: 10px;
+  border: 1px solid purple;
+  font-size: 16px;
+}
+input {
+  width: 85%;
+  max-width: 350px;
+}
+button {
+  background: purple;
+  color: white;
+  cursor: pointer;
+}
+#answer {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  margin-top: 20px;
+  color: purple;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Nisha AI ❤️</h1>
+<div class="logo">❤️</div>
+
+<select id="language">
+<option>हिंदी</option>
+<option>मराठी</option>
+<option>English</option>
+</select>
+
+<h2>Hi! I'm Pavan.</h2>
+<p>Nisha AI में आपका स्वागत है। ❤️</p>
+
+<input id="question" placeholder="अपना सवाल लिखें">
+<br>
+<button onclick="sendMessage()">भेजें ❤️</button>
+
+<p id="answer"></p>
+
+<script>
+function sendMessage() {
+
+let q = document.getElementById("question").value.toLowerCase().trim();
+let lang = document.getElementById("language").value;
+let answer = document.getElementById("answer");
+
+if (q === "") {
+answer.innerText = "पहले सवाल लिखिए।";
+}
+
+else if (lang === "हिंदी") {
+
+if (q.includes("नाम")) {
+answer.innerText = "मेरा नाम Nisha AI है। ❤️";
+}
+else if (q.includes("कैसे हो")) {
+answer.innerText = "मैं अच्छी हूँ! 😊";
+}
+else if (q.includes("नमस्ते") || q.includes("नमस्कार")) {
+answer.innerText = "नमस्ते! आपका स्वागत है। ❤️";
+}
+else if (q.includes("शायरी")) {
+answer.innerText = "हर दिन नई उम्मीद लेकर आता है। ❤️";
+}
+else if (q.includes("राजधानी")) {
+answer.innerText = "भारत की राजधानी नई दिल्ली है।";
+}
+else if (q.includes("कितने राज्य")) {
+answer.innerText = "भारत में 28 राज्य हैं। ❤️";
+}
+else if (q.includes("भारत के प्रधानमंत्री")) {
+answer.innerText = "भारत के प्रधानमंत्री की जानकारी अपडेट करनी होगी।";
+}
+else if (q.includes("भारत")) {
+answer.innerText = "भारत हमारी महान मातृभूमि है। 🇮🇳";
+}
+else {
+answer.innerText = "अभी मुझे इस सवाल का जवाब नहीं पता।";
+}
+
+}
+
+else if (lang === "मराठी") {
+
+if (q.includes("नाव")) {
+answer.innerText = "माझे नाव Nisha AI आहे. ❤️";
+}
+else if (q.includes("कसे आहेस")) {
+answer.innerText = "मी छान आहे! 😊";
+}
+else if (q.includes("नमस्कार")) {
+answer.innerText = "नमस्कार! तुमचे स्वागत आहे. ❤️";
+}
+else if (q.includes("राजधानी")) {
+answer.innerText = "भारताची राजधानी नवी दिल्ली आहे.";
+}
+else if (q.includes("किती राज्य")) {
+answer.innerText = "भारतामध्ये 28 राज्ये आहेत.";
+}
+else if (q.includes("शायरी")) {
+answer.innerText = "प्रत्येक दिवस नवी आशा घेऊन येतो. ❤️";
+}
+else {
+answer.innerText = "मला अजून या प्रश्नाचे उत्तर माहित नाही.";
+}
+
+}
+
+else {
+
+if (q.includes("hello")) {
+answer.innerText = "Hello! Welcome to Nisha AI. ❤️";
+}
+else if (q.includes("name")) {
+answer.innerText = "My name is Nisha AI. ❤️";
+}
+else if (q.includes("how are you")) {
+answer.innerText = "I am fine! How are you? 😊";
+}
+else if (q.includes("capital")) {
+answer.innerText = "The capital of India is New Delhi.";
+}
+else if (q.includes("states")) {
+answer.innerText = "India has 28 states.";
+}
+else {
+answer.innerText = "I don't know the answer yet.";
+}
+
+}
+
+}
+</script>
+
+</body>
+</html>
